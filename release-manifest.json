@@ -1,0 +1,24 @@
+{
+    "release_authorized":  true,
+    "publication_status":  "approved_by_data_administrator",
+    "source_access_controls":  "UKR-controlled Foundry project; not declassified",
+    "models":  23,
+    "parts":  489,
+    "models_with_images":  23,
+    "parts_with_images":  346,
+    "parts_without_images":  143,
+    "parts_with_prices":  123,
+    "unique_image_files":  219,
+    "reviewed_asset_overlays":  [
+                                    {
+                                        "id":  "p-7e5e5fdfb7c6e701",
+                                        "name":  "Ізолятор"
+                                    }
+                                ],
+    "reviewed_overlay_policy":  "unambiguous source-matching files; verify current Ontology state before release",
+    "snapshot_date":  "2026-12-01",
+    "pdf_files_included":  false,
+    "admin_actions_included":  false,
+    "foundry_api_runtime_required":  false,
+    "credentials_included":  false
+}
